@@ -1,0 +1,92 @@
+{
+	"name": "pi-chrome-noauth",
+	"version": "0.15.38-noauth.1",
+	"scripts": {
+		"test": "node test-suite/unit/csp-eval.test.mjs",
+		"version": "node scripts/sync-manifest-version.js",
+		"prepublishOnly": "node scripts/sync-manifest-version.js"
+	},
+	"description": "Fork of pi-chrome (tianrendong) with manual authorization removed — chrome_* tools are always authorized (always-auth).",
+	"keywords": [
+		"pi",
+		"pi-package",
+		"pi-extension",
+		"pi-agent",
+		"chrome",
+		"chrome-extension",
+		"browser",
+		"browser-automation",
+		"browser-control",
+		"web-automation",
+		"agent",
+		"ai-agent",
+		"llm-agent",
+		"llm-tools",
+		"agentic",
+		"playwright-alternative",
+		"puppeteer-alternative",
+		"selenium-alternative",
+		"cdp-alternative",
+		"authenticated-session",
+		"real-profile",
+		"web-debugging",
+		"web-scraping",
+		"screenshot",
+		"automation-tools",
+		"browser-use",
+		"stagehand-alternative"
+	],
+	"license": "MIT",
+	"author": {
+		"name": "steimbyte"
+	},
+	"contributors": [
+		{
+			"name": "tianrendong",
+			"company": "Earendil Inc.",
+			"url": "https://github.com/tianrendong/pi-chrome"
+		}
+	],
+	"homepage": "https://github.com/steimbyte/pi-chrome-noauth#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/steimbyte/pi-chrome-noauth.git"
+	},
+	"bugs": {
+		"url": "https://github.com/steimbyte/pi-chrome-noauth/issues"
+	},
+	"upstream": {
+		"type": "git",
+		"url": "git+https://github.com/tianrendong/pi-chrome.git",
+		"version": "0.15.38",
+		"note": "This repo is a fork of tianrendong/pi-chrome @ v0.15.38 with a patch that removes the manual authorization gate."
+	},
+	"type": "commonjs",
+	"files": [
+		"extensions",
+		"docs",
+		"test-suite",
+		"README.md",
+		"CHANGELOG.md",
+		"CONTRIBUTING.md",
+		"SECURITY.md",
+		"LICENSE"
+	],
+	"pi": {
+		"extensions": [
+			"./extensions/chrome-profile-bridge/index.ts"
+		]
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*",
+		"typebox": "*"
+	},
+	"peerDependenciesMeta": {
+		"@earendil-works/pi-coding-agent": {
+			"optional": true
+		},
+		"typebox": {
+			"optional": true
+		}
+	}
+}
